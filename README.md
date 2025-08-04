@@ -1,56 +1,34 @@
-# Mensajes Iglesia
+# 🕊️ Mensajes Iglesia – WhatsApp Desktop App
 
-Mensajes Iglesia is a desktop application built with Python and Tkinter that allows users to send WhatsApp messages to groups using contact data stored in Excel. It’s designed for churches or community groups that want a simple tool for managing mass communication.
+**Mensajes Iglesia** is a desktop application developed for **Boundless Church** to send personalized WhatsApp messages to groups using Excel contact data.
 
-![App Icon](Boundless.png)
+![Boundless Logo](Boundless.png)
 
-## 🛠 Features
+---
 
-- Send WhatsApp messages to multiple contacts directly from an Excel file.
-- Built with a simple, intuitive GUI using Tkinter.
-- Uses Twilio API to connect to WhatsApp.
-- Drag-and-drop Excel file loading.
-- Message preview before sending.
+## 🛠️ Features
 
-## 📦 Requirements
+- ✅ Read contact data from Excel (.xlsx)
+- ✅ Send WhatsApp messages using Twilio API
+- ✅ Built with Python GUI (Tkinter) and packaged for macOS
+- ✅ Easy to use with no coding required
 
-- Python 3.8+
-- Tkinter
-- `pandas`
-- `openpyxl`
-- `twilio`
+---
 
-Install everything using:
+## 📦 Download
+
+🔽 Click below to download the app:
+
+👉 [**Download gui_iglesia.app (macOS)**](https://drive.google.com/your-real-link)
+
+> ⚠️ Only available for authorized church staff. Please do not redistribute.
+
+---
+
+## 🧾 Requirements (for developers)
+
+If you want to run the app from source:
 
 ```bash
 pip install -r requirements.txt
-```
-
-## 🚀 How to Run
-
-```bash
 python gui_iglesia.py
-```
-
-## 📁 Excel Format
-
-Ensure your Excel file (e.g., `contactos_iglesia.xlsx`) has a column labeled:
-
-```
-Name        | Phone
-------------|------------
-Juan Pérez  | +1234567890
-```
-
-## 📸 Screenshot (optional)
-You can add a screenshot of the interface here if you want.
-
-## 📝 License
-
-This project is for **demonstration and educational purposes only**. Not intended for public redistribution.
-
-## 👤 Author
-
-- **Oscar Mochizaki**  
-  [LinkedIn](https://www.linkedin.com/in/oscar-mochizaki20)  
-  [GitHub](https://github.com/omochizaki)
